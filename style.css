@@ -44,7 +44,7 @@ body {
 
     background: none;
     border: 0.5px solid black;
-    backdrop-filter: blur(5px);
+    backdrop-filter: blur(2px);
 }
 
 #amount {
@@ -55,17 +55,15 @@ body {
 
 @media (prefers-color-scheme: dark) {
     body {
-        background-color: #181818;
-    }
-
-    #slider {
-        background-color: #181818;
-        border: 2px solid white;
+        background-image: radial-gradient(rgba(0, 0, 0, 0.7) 1px, rgb(20, 20, 20) 0);
     }
 
     #slider::-webkit-slider-thumb {
-        border: 2px solid white;
-        background-color: #181818;
+        border: 2px solid black;
+    }
+
+    #slider::-webkit-slider-thumb:active {
+        border: 0.5px solid black;
     }
 
     #amount {
